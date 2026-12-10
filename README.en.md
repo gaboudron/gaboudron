@@ -64,13 +64,11 @@ gabriel = {
 
 <p align="center">
   <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api?username=gaboudron&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gaboudron&theme=github_dark"
     alt="Gabriel's GitHub Stats"
   />
   <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaboudron&layout=compact&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9&border_radius=10"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gaboudron&theme=github_dark"
     alt="Gabriel's Top Languages"
   />
 </p>
